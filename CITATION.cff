@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use or reference this theoretical model, please cite it as below."
+authors:
+  - family-names: "Kimberg"
+    given-names: "Anton V."
+title: "GSA-Model v8.0: Gravity, Cosmology, Quantum Mechanics, and Gauge Structure as Asymptotic Limits of a Causal Hysteretic Network"
+version: 8.0.0
+date-released: 2026-12-06
