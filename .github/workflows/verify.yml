@@ -1,0 +1,32 @@
+name: GSA-Model v8.0 Numerical Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  verify-theory:
+    name: Verify Clifford Algebra, Spin-1/2 & Discrete Noether
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy
+
+      - name: Run GSA-Model v8.0 verification suite
+        run: |
+          python scripts/verify_gsa_v8.py
